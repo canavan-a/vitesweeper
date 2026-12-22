@@ -1,5 +1,5 @@
 # Use an official Golang runtime as a base image
-FROM golang:1.21-alpine AS builder
+FROM golang:1.27-alpine AS builder
 
 # Set the working directory inside the container
 WORKDIR /server

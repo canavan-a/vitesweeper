@@ -18,7 +18,7 @@ jobs:
 
         uses: actions/setup-node@v3
         with:
-          node-version: 18 # Adjust to your Node.js version
+          node-version: 22 # Adjust to your Node.js version
 
       - name: Install dependencies in the cloned repository
         working-directory: ./client
